@@ -9,16 +9,9 @@ import estilosGlobais from '../../assets/estilosGlobais';
 import estilos from "./estilos";
 
 export default function TelaInicio(props) {
-    function abrirFinais() {
-        props.navigation.navigate("TelaFinais");
-    }
 
-    function abrirArtilheiros() {
-        props.navigation.navigate("TelaArtilheiros");
-    }
-
-    function abrirTitulos() {
-        props.navigation.navigate("TelaTitulos");
+    function abrirTela(tela) {
+        props.navigation.navigate(tela);
     }
 
     return (
@@ -27,9 +20,9 @@ export default function TelaInicio(props) {
             <Text style={estilosGlobais.titulo}>Brasil nas copas do mundo</Text>
 
             <View style={estilos.containerItens}>
-                <ItemInicio titulo="Finais" imagem={bgFinais} acao={abrirFinais} />
-                <ItemInicio titulo="Artilheiros" imagem={bgArtilheiros} acao={abrirArtilheiros} />
-                <ItemInicio titulo="Títulos" imagem={bgTitulos} acao={abrirTitulos} />
+                <ItemInicio titulo="Finais" imagem={bgFinais} acao={() => abrirTela("TelaFinais")} />
+                <ItemInicio titulo="Artilheiros" imagem={bgArtilheiros} acao={() => abrirTela("TelaArtilheiros")} />
+                <ItemInicio titulo="Títulos" imagem={bgTitulos} acao={() => abrirTela("TelaTitulos")} />
             </View>
 
         </ImageBackground>
