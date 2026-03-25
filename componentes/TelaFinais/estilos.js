@@ -13,8 +13,7 @@ const estilos = StyleSheet.create({
         paddingBottom: isWeb && 50,
         width: '100%'
     },
-    containerItens: {
-        width: '100%',
+    containerItens: {        
         alignItems: 'center',
         flex: 1,
         gap: 30,
