@@ -10,16 +10,20 @@ const estilos = StyleSheet.create({
     },
     containerScroll: {
         height: isWeb && '100vh',
-        paddingBottom: isWeb && 50
+        paddingBottom: isWeb && 50,
+        width: '100%'
     },
     containerItens: {
         gap: 30,
-        paddingBottom: 50
+        paddingBottom: 50,
+        width: '90%'
     },
     cardItem: {
         width: '100%',
-        minWidth: 320,
-        height: 200
+        minWidth: 300,
+        maxWidth: 450,
+        height: 220,
+        alignSelf: 'center'
     },
     overlay: {
         backgroundColor: '#00000080',
@@ -56,7 +60,7 @@ const estilos = StyleSheet.create({
     },
     anos: {
         color: '#fff',
-        fontSize: 18,
+        fontSize: 18
     },
 });
 

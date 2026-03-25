@@ -7,7 +7,12 @@ const estilos = StyleSheet.create({
     principal: {
         width: '100%',
         flex: 1,
-        alignItems: 'center',
+        alignItems: 'center'
+    },
+    containerScroll: {
+        height: isWeb && '100vh',
+        paddingBottom: isWeb && 50,
+        width: '100%'
     },
     containerItens: {
         width: '90%',
@@ -18,15 +23,14 @@ const estilos = StyleSheet.create({
     },
     cardItem: {
         width: '100%',
-        maxWidth: 360,
-        flex: 1,
-        height: isWeb && '20vh',
-        maxHeight: !isWeb && 225
+        maxWidth: 450,
+        flex: 1,        
+        height:  190        
     },
-    viewInterna: {
+    overlay: {
         backgroundColor: '#00000080',
         flex: !isWeb ? 1 : 0,
-        flexBasis: isWeb && '20vh',
+        flexBasis: 190,
         justifyContent: 'center',
         alignItems: 'center',
         borderRadius: !isWeb && 25

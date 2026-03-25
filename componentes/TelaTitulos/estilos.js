@@ -6,44 +6,44 @@ const isWeb = Device.deviceName === null;
 const estilos = StyleSheet.create({
     containerBg: {
         width: '100%',
-        alignItems: 'center',
+        alignItems: 'center'
     },
     containerScroll: {
         height: isWeb && '100vh',
         paddingBottom: isWeb && 50,
-        width: '100%',
+        width: '100%'
     },
     containerItens: {
         gap: 30,
         paddingBottom: 50,
-        width: '90%',
+        width: '90%'
     },
     cardItem: {
         width: '100%',
         minWidth: 300,
-        maxWidth: 500,
+        maxWidth: 450,
         height: 180,
-        alignSelf: 'center',
+        alignSelf: 'center'
     },
     overlay: {
         backgroundColor: '#00000080',
         padding: 15,
         borderRadius: !isWeb && 25,
         flex: 1,
-        gap: 15,
+        gap: 15
     },
     containerSuperior: {
         flexDirection: 'row',
-        justifyContent: 'space-between',
+        justifyContent: 'space-between'
     },
     sede: {
         color: '#fff',
-        fontSize: 22,
+        fontSize: 22
     },
     ano: {
         color: '#fff',
         fontSize: 70,
-        textAlign: 'center',
+        textAlign: 'center'
     },
     star1: {
         width: 30,

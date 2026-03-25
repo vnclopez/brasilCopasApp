@@ -6,22 +6,25 @@ const isWeb = (Device.deviceName === null);
 const estilos = StyleSheet.create({
     containerBg: {
         width: '100%',
-        alignItems: 'center',
+        alignItems: 'center'
     },
     containerScroll: {
         height: isWeb && '100vh',
-        paddingBottom: isWeb && 50
+        paddingBottom: isWeb && 50,
+        width: '100%'
     },
     containerItens: {
         width: '100%',
         alignItems: 'center',
         flex: 1,
         gap: 30,
-        paddingBottom: 50
+        paddingBottom: 50,
+        width: '90%'
     },
     cardItem: {
         width: '100%',
         minWidth: 320,
+        maxWidth: 450,
         height: isWeb && 160
     },
     overlay: {

@@ -14,7 +14,7 @@ export default function TelaArtilheiros() {
     return (
         <ImageBackground source={fundo} style={estilos.containerBg}>
 
-            <ScrollView style={estilos.containerScroll}>
+            <ScrollView style={estilos.containerScroll} contentContainerStyle={{ alignItems: 'center' }}>
 
                 <Text style={estilosGlobais.titulo}>Artilheiros</Text>
 

@@ -1,4 +1,4 @@
-import { ImageBackground, Text, View } from "react-native";
+import { ImageBackground, Text, View, ScrollView } from "react-native";
 
 import fundo from '../../assets/background.png';
 import bgFinais from '../../assets/bg_finais.png';
@@ -17,13 +17,17 @@ export default function TelaInicio(props) {
     return (
         <ImageBackground source={fundo} style={estilos.principal}>
 
-            <Text style={estilosGlobais.titulo}>Brasil nas copas do mundo</Text>
+            <ScrollView style={estilos.containerScroll} contentContainerStyle={{ alignItems: 'center' }}>
 
-            <View style={estilos.containerItens}>
-                <ItemInicio titulo="Finais" imagem={bgFinais} acao={() => abrirTela("TelaFinais")} />
-                <ItemInicio titulo="Artilheiros" imagem={bgArtilheiros} acao={() => abrirTela("TelaArtilheiros")} />
-                <ItemInicio titulo="Títulos" imagem={bgTitulos} acao={() => abrirTela("TelaTitulos")} />
-            </View>
+                <Text style={estilosGlobais.titulo}>Brasil nas copas do mundo</Text>
+
+                <View style={estilos.containerItens}>
+                    <ItemInicio titulo="Finais" imagem={bgFinais} acao={() => abrirTela("TelaFinais")} />
+                    <ItemInicio titulo="Artilheiros" imagem={bgArtilheiros} acao={() => abrirTela("TelaArtilheiros")} />
+                    <ItemInicio titulo="Títulos" imagem={bgTitulos} acao={() => abrirTela("TelaTitulos")} />
+                </View>
+
+            </ScrollView>
 
         </ImageBackground>
     );
